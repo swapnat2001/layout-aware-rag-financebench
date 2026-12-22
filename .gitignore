@@ -1,0 +1,22 @@
+﻿# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / local env
+.env
+
+# Heavy local data (PDFs, vector DB, large Docling JSON caches)
+data/raw_pdfs/
+data/chroma_db/
+data/parsed_cache/checkpoints_*/
+data/parsed_cache/*_full_docling.json
+
+# Keep lightweight benchmark & timing CSVs visible on GitHub
+!data/results_*.csv
+!data/parsed_cache/timing_*.csv
+
+# OS clutter
+.DS_Store
+Thumbs.db

@@ -1,0 +1,882 @@
+[
+  {
+    "chunk_id": "3M_2018_10K_txt_0",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "General",
+    "page_no": 55,
+    "bbox": {
+      "page_no": 55,
+      "l": 56.7,
+      "t": 730.25,
+      "r": 541.87,
+      "b": 703.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: General] Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_1",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "General",
+    "page_no": 55,
+    "bbox": {
+      "page_no": 55,
+      "l": 56.7,
+      "t": 667.25,
+      "r": 159.27,
+      "b": 640.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: General] /s/ PricewaterhouseCoopers LLP Minneapolis, Minnesota February 7, 2019"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_2",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "General",
+    "page_no": 55,
+    "bbox": {
+      "page_no": 55,
+      "l": 56.7,
+      "t": 631.25,
+      "r": 225.77,
+      "b": 622.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: General] We have served as the Company's auditor since 1975."
+  },
+  {
+    "chunk_id": "3M_2018_10K_tbl_3",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "table",
+    "section_header": "3M Company and Subsidiaries Consolidated Statement of Incom e Years ended December 31",
+    "page_no": 56,
+    "bbox": {
+      "page_no": 56,
+      "l": 55.63,
+      "t": 703.78,
+      "r": 543.92,
+      "b": 470.73,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Table | Section: 3M Company and Subsidiaries Consolidated Statement of Incom e Years ended December 31 | Page: 56]\n| (Millions, except per share amounts)                                | 2018     | 2017     | 2016     |\n|---------------------------------------------------------------------|----------|----------|----------|\n| Net sales                                                           | $ 32,765 | $ 31,657 | $ 30,109 |\n| Operating expenses                                                  |          |          |          |\n| Cost of sales                                                       | 16,682   | 16,055   | 15,118   |\n| Selling, general and administrative expenses                        | 7,602    | 6,626    | 6,311    |\n| Research, development and related expenses                          | 1,821    | 1,870    | 1,764    |\n| Gain on sale of businesses                                          | (547)    | (586)    | (111)    |\n| Total operating expenses                                            | 25,558   | 23,965   | 23,082   |\n| Operating income                                                    | 7,207    | 7,692    | 7,027    |\n| Other expense (income), net                                         | 207      | 144      | (26)     |\n| Income before income taxes                                          | 7,000    | 7,548    | 7,053    |\n| Provision for income taxes                                          | 1,637    | 2,679    | 1,995    |\n| Net income including noncontrolling interest                        | $ 5,363  | $ 4,869  | $ 5,058  |\n| Less: Net income attributable to noncontrolling interest            | 14       | 11       | 8        |\n| Net income attributable to 3M                                       | $ 5,349  | $ 4,858  | $ 5,050  |\n| Weighted average 3M common shares outstanding - basic               | 588.5    | 597.5    | 604.7    |\n| Earnings per share attributable to 3M common shareholders - basic   | $ 9.09   | $ 8.13   | $ 8.35   |\n| Weighted average 3M common shares outstanding - diluted             | 602.0    | 612.7    | 618.7    |\n| Earnings per share attributable to 3M common shareholders - diluted | $ 8.89   | $ 7.93   | $ 8.16   |"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_4",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "3M Company and Subsidiaries Consolidated Statement of Incom e Years ended December 31",
+    "page_no": 56,
+    "bbox": {
+      "page_no": 56,
+      "l": 56.7,
+      "t": 462.65,
+      "r": 370.6,
+      "b": 454.01,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: 3M Company and Subsidiaries Consolidated Statement of Incom e Years ended December 31] The accompanying Notes to Consolidated Financial Statements are an integral part of this statement."
+  },
+  {
+    "chunk_id": "3M_2018_10K_tbl_5",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "table",
+    "section_header": "Consolidated Statement of Comprehensive Incom e Years ended December 31",
+    "page_no": 57,
+    "bbox": {
+      "page_no": 57,
+      "l": 55.46,
+      "t": 703.58,
+      "r": 544.1,
+      "b": 610.16,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Table | Section: Consolidated Statement of Comprehensive Incom e Years ended December 31 | Page: 57]\n| (Millions)                                                          | 2018    | 2017    | 2016    |\n|---------------------------------------------------------------------|---------|---------|---------|\n| Net income including noncontrolling interest                        | $ 5,363 | $ 4,869 | $ 5,058 |\n| Other comprehensive income (loss), net of tax:                      |         |         |         |\n| Cumulative translation adjustment                                   | (467)   | 373     | (331)   |\n| Defined benefit pension and postretirement plans adjustment         | 444     | 52      | (524)   |\n| Cash flow hedging instruments, unrealized gain (loss)               | 176     | (203)   | (33)    |\n| Total other comprehensive income (loss), net of tax                 | 153     | 222     | (888)   |\n| Comprehensive income (loss) including noncontrolling interest       | 5,516   | 5,091   | 4,170   |\n| Comprehensive (income) loss attributable to noncontrolling interest | (8)     | (14)    | (6)     |\n| Comprehensive income (loss) attributable to 3M                      | $ 5,508 | $ 5,077 | $ 4,164 |"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_6",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "Consolidated Statement of Comprehensive Incom e Years ended December 31",
+    "page_no": 57,
+    "bbox": {
+      "page_no": 57,
+      "l": 56.7,
+      "t": 601.85,
+      "r": 370.6,
+      "b": 593.21,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: Consolidated Statement of Comprehensive Incom e Years ended December 31] The accompanying Notes to Consolidated Financial Statements are an integral part of this statement."
+  },
+  {
+    "chunk_id": "3M_2018_10K_tbl_7",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "table",
+    "section_header": "3M Company and Subsidiaries Consolidated Balance Shee t At December 31",
+    "page_no": 58,
+    "bbox": {
+      "page_no": 58,
+      "l": 55.68,
+      "t": 703.26,
+      "r": 544.21,
+      "b": 281.96,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Table | Section: 3M Company and Subsidiaries Consolidated Balance Shee t At December 31 | Page: 58]\n| (Dollars in millions, except per share amount)              | December 31, 2018   | December 31, 2017   |\n|-------------------------------------------------------------|---------------------|---------------------|\n| Assets                                                      |                     |                     |\n| Current assets                                              |                     |                     |\n| Cash and cash equivalents                                   | $ 2,853             | $ 3,053             |\n| Marketable securities - current                             | 380                 | 1,076               |\n| Accounts receivable - net of allowances of $95 and $103     | 5,020               | 4,911               |\n| Inventories                                                 |                     |                     |\n| Finished goods                                              | 2,120               | 1,915               |\n| Work in process                                             | 1,292               | 1,218               |\n| Raw materials and supplies                                  | 954                 | 901                 |\n| Total inventories                                           | 4,366               | 4,034               |\n| Prepaids                                                    | 741                 | 937                 |\n| Other current assets                                        | 349                 | 266                 |\n| Total current assets                                        | 13,709              | 14,277              |\n| Property, plant and equipment                               | 24,873              | 24,914              |\n| Less: Accumulated depreciation                              | (16,135)            | (16,048)            |\n| Property, plant and equipment - net                         | 8,738               | 8,866               |\n| Goodwill                                                    | 10,051              | 10,513              |\n| Intangible assets - net                                     | 2,657               | 2,936               |\n| Other assets                                                | 1,345               | 1,395               |\n| Total assets                                                | $ 36,500            | $ 37,987            |\n| Liabilities                                                 |                     |                     |\n| Current liabilities                                         |                     |                     |\n| Short-term borrowings and current portion of long-term debt | $ 1,211             | $ 1,853             |\n| Accounts payable                                            | 2,266               | 1,945               |\n| Accrued payroll                                             | 749                 | 870                 |\n| Accrued income taxes                                        | 243                 | 310                 |\n| Other current liabilities                                   | 2,775               | 2,709               |\n| Total current liabilities                                   | 7,244               | 7,687               |\n| Long-term debt                                              | 13,411              | 12,096              |\n| Pension and postretirement benefits                         | 2,987               | 3,620               |\n| Other liabilities                                           | 3,010               | 2,962               |\n| Total liabilities                                           | $ 26,652            | $ 26,365            |\n| Commitments and contingencies (Note 16)                     |                     |                     |\n| Equity                                                      |                     |                     |\n| 3M Company shareholders' equity:                            | $                   | $                   |\n| Common stock par value, $.01 par value                      | 9                   | 9                   |\n| Shares outstanding - 2018: 576,575,168                      |                     |                     |\n| Shares outstanding - 2017: 594,884,237                      |                     |                     |\n| Additional paid-in capital                                  | 5,643               | 5,352               |\n| Retained earnings                                           | 40,636              | 39,115              |\n| Treasury stock                                              | (29,626)            | (25,887)            |\n| Accumulated other comprehensive income (loss)               | (6,866)             | (7,026)             |\n| Total 3M Company shareholders' equity                       | 9,796               | 11,563              |\n| Noncontrolling interest                                     | 52                  | 59                  |\n| Total equity                                                | $ 9,848             | $ 11,622            |\n| Total liabilities and equity                                | $ 36,500            | $ 37,987            |"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_8",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "3M Company and Subsidiaries Consolidated Balance Shee t At December 31",
+    "page_no": 58,
+    "bbox": {
+      "page_no": 58,
+      "l": 56.7,
+      "t": 274.25,
+      "r": 370.6,
+      "b": 265.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: 3M Company and Subsidiaries Consolidated Balance Shee t At December 31] The accompanying Notes to Consolidated Financial Statements are an integral part of this statement."
+  },
+  {
+    "chunk_id": "3M_2018_10K_tbl_9",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "table",
+    "section_header": "3M Company and Subsidiaries Consolidated Statement of Changes in Equit y Years Ended December 31",
+    "page_no": 59,
+    "bbox": {
+      "page_no": 59,
+      "l": 55.6,
+      "t": 713.08,
+      "r": 544.46,
+      "b": 318.99,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Table | Section: 3M Company and Subsidiaries Consolidated Statement of Changes in Equit y Years Ended December 31 | Page: 59]\n| (Dollars in millions, except per share amounts)               | Total    | 3M Company Shareholders - Common Stock and Additional Paid-in Capital   | 3M Company Shareholders - Retained Earnings   | 3M Company Shareholders - Treasury Stock   | 3M Company Shareholders - Accumulated Other Comprehensive Income (Loss)   | Non- controlling Interest   |\n|---------------------------------------------------------------|----------|-------------------------------------------------------------------------|-----------------------------------------------|--------------------------------------------|---------------------------------------------------------------------------|-----------------------------|\n| Balance at December 31, 2015                                  | $ 11,468 | $ 4,800                                                                 | $ 36,296                                      | $ (23,308)                                 | $ (6,359)                                                                 | $ 39                        |\n| Net income                                                    | 5,058    |                                                                         | 5,050                                         |                                            |                                                                           | 8                           |\n| Other comprehensive income (loss), net of tax:                |          |                                                                         |                                               |                                            |                                                                           |                             |\n| Cumulative translation adjustment                             | (331)    |                                                                         |                                               |                                            | (329)                                                                     | (2)                         |\n| Defined benefit pension and post-retirement plans adjustment  | (524)    |                                                                         |                                               |                                            | (524)                                                                     | -                           |\n| Cash flow hedging instruments - unrealized gain (loss)        | (33)     |                                                                         |                                               |                                            | (33)                                                                      | -                           |\n| Total other comprehensive income (loss), net of tax           | (888)    |                                                                         |                                               |                                            |                                                                           |                             |\n| Dividends declared ($4.44 per share, Note 8)                  | (2,678)  |                                                                         | (2,678)                                       |                                            |                                                                           |                             |\n| Stock-based compensation                                      | 270      | 270                                                                     |                                               |                                            |                                                                           |                             |\n| Reacquired stock                                              | (3,699)  |                                                                         |                                               | (3,699)                                    |                                                                           |                             |\n| Issuances pursuant to stock option and benefit plans          | 812      |                                                                         | (761)                                         | 1,573                                      |                                                                           |                             |\n| Balance at December 31, 2016                                  | $ 10,343 | $ 5,070                                                                 | $ 37,907                                      | $ (25,434)                                 | $ (7,245)                                                                 | $ 45                        |\n| Net income                                                    | 4,869    |                                                                         | 4,858                                         |                                            |                                                                           | 11                          |\n| Other comprehensive income (loss), net of tax:                |          |                                                                         |                                               |                                            |                                                                           |                             |\n| Cumulative translation adjustment                             | 373      |                                                                         |                                               |                                            | 370                                                                       | 3                           |\n| Defined benefit pension and post-retirement plans adjustment  | 52       |                                                                         |                                               |                                            | 52                                                                        | -                           |\n| Cash flow hedging instruments - unrealized gain (loss)        | (203)    |                                                                         |                                               |                                            | (203)                                                                     | -                           |\n| Total other comprehensive income (loss), net of tax           | 222      |                                                                         |                                               |                                            |                                                                           |                             |\n| Dividends declared ($4.70 per share, Note 8)                  | (2,803)  |                                                                         | (2,803)                                       |                                            |                                                                           |                             |\n| Stock-based compensation                                      | 291      | 291                                                                     |                                               |                                            |                                                                           |                             |\n| Reacquired stock                                              | (2,044)  |                                                                         |                                               | (2,044)                                    |                                                                           |                             |\n| Issuances pursuant to stock option and benefit plans          | 744      |                                                                         | (847)                                         | 1,591                                      |                                                                           |                             |\n| Balance at December 31, 2017                                  | $ 11,622 | $ 5,361                                                                 | $ 39,115                                      | $ (25,887)                                 | $ (7,026)                                                                 | $ 59                        |\n| Net income                                                    | 5,363    |                                                                         | 5,349                                         |                                            |                                                                           | 14                          |\n| Other comprehensive income (loss), net of tax:                |          |                                                                         |                                               |                                            |                                                                           |                             |\n| Cumulative translation adjustment                             | (467)    |                                                                         |                                               |                                            | (461)                                                                     | (6)                         |\n| Defined benefit pension and post-retirement plans adjustment  | 444      |                                                                         |                                               |                                            | 444                                                                       | -                           |\n| Cash flow hedging instruments - unrealized gain (loss)        | 176      |                                                                         |                                               |                                            | 176                                                                       | -                           |\n| Total other comprehensive income (loss), net of tax           | 153      |                                                                         |                                               |                                            |                                                                           |                             |\n| Dividends declared ($5.44 per share, Note 8)                  | (3,193)  |                                                                         | (3,193)                                       |                                            |                                                                           |                             |\n| Transfer of ownership involving non-wholly owned subsidiaries | -        |                                                                         | 14                                            |                                            | 1                                                                         | (15)                        |\n| Stock-based compensation                                      | 291      | 291                                                                     |                                               |                                            |                                                                           |                             |\n| Reacquired stock                                              | (4,888)  |                                                                         |                                               | (4,888)                                    |                                                                           |                             |\n| Issuances pursuant to stock option and benefit plans          | 500      |                                                                         | (649)                                         | 1,149                                      |                                                                           |                             |\n| Balance at December 31, 2018                                  | $ 9,848  | $ 5,652                                                                 | $ 40,636                                      | $ (29,626)                                 | $ (6,866)                                                                 | $ 52                        |\n| Supplemental share information                                |          |                                                                         | 2018                                          | 2017                                       |                                                                           | 2016                        |\n| Treasury stock                                                |          |                                                                         |                                               |                                            |                                                                           |                             |\n| Beginning balance                                             |          |                                                                         | 349,148,819                                   |                                            | 347,306,778                                                               | 334,702,932                 |\n| Reacquired stock                                              |          |                                                                         | 23,526,293                                    |                                            | 10,209,963                                                                | 22,602,748                  |\n| Issuances pursuant to stock options and benefit plans         |          |                                                                         | (5,217,224)                                   |                                            | (8,367,922)                                                               | (9,998,902)                 |\n| Ending balance                                                |          |                                                                         | 367,457,888                                   |                                            | 349,148,819                                                               | 347,306,778                 |"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_10",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "3M Company and Subsidiaries Consolidated Statement of Changes in Equit y Years Ended December 31",
+    "page_no": 59,
+    "bbox": {
+      "page_no": 59,
+      "l": 56.7,
+      "t": 314.45,
+      "r": 370.6,
+      "b": 305.81,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: 3M Company and Subsidiaries Consolidated Statement of Changes in Equit y Years Ended December 31] The accompanying Notes to Consolidated Financial Statements are an integral part of this statement."
+  },
+  {
+    "chunk_id": "3M_2018_10K_tbl_11",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "table",
+    "section_header": "3M Company and Subsidiaries Consolidated Statement of Cash Flow s Years ended December 31",
+    "page_no": 60,
+    "bbox": {
+      "page_no": 60,
+      "l": 55.53,
+      "t": 703.72,
+      "r": 544.61,
+      "b": 296.59,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Table | Section: 3M Company and Subsidiaries Consolidated Statement of Cash Flow s Years ended December 31 | Page: 60]\n| (Millions)                                                                                                         | 2018    | 2017    | 2016    |\n|--------------------------------------------------------------------------------------------------------------------|---------|---------|---------|\n| Cash Flows from Operating Activities                                                                               |         |         |         |\n| Net income including noncontrolling interest                                                                       | $ 5,363 | $ 4,869 | $ 5,058 |\n| Adjustments to reconcile net income including noncontrolling interest to net cash provided by operating activities |         |         |         |\n| Depreciation and amortization                                                                                      | 1,488   | 1,544   | 1,474   |\n| Company pension and postretirement contributions                                                                   | (370)   | (967)   | (383)   |\n| Company pension and postretirement expense                                                                         | 410     | 334     | 250     |\n| Stock-based compensation expense                                                                                   | 302     | 324     | 298     |\n| Gain on sale of businesses                                                                                         | (545)   | (586)   | (111)   |\n| Deferred income taxes                                                                                              | (57)    | 107     | 7       |\n| Changes in assets and liabilities                                                                                  |         |         |         |\n| Accounts receivable                                                                                                | (305)   | (245)   | (313)   |\n| Inventories                                                                                                        | (509)   | (387)   | 57      |\n| Accounts payable                                                                                                   | 408     | 24      | 148     |\n| Accrued income taxes (current and long-term)                                                                       | 134     | 967     | 101     |\n| Other - net                                                                                                        | 120     | 256     | 76      |\n| Net cash provided by (used in) operating activities                                                                | 6,439   | 6,240   | 6,662   |\n| Cash Flows from Investing Activities                                                                               |         |         |         |\n| Purchases of property, plant and equipment (PP&E)                                                                  | (1,577) | (1,373) | (1,420) |\n| Proceeds from sale of PP&E and other assets                                                                        | 262     | 49      | 58      |\n| Acquisitions, net of cash acquired                                                                                 | 13      | (2,023) | (16)    |\n| Purchases of marketable securities and investments                                                                 | (1,828) | (2,152) | (1,410) |\n| Proceeds from maturities and sale of marketable securities and investments                                         | 2,497   | 1,354   | 1,247   |\n| Proceeds from sale of businesses, net of cash sold                                                                 | 846     | 1,065   | 142     |\n| Other - net                                                                                                        | 9       | (6)     | (4)     |\n| Net cash provided by (used in) investing activities                                                                | 222     | (3,086) | (1,403) |\n| Cash Flows from Financing Activities                                                                               |         |         |         |\n| Change in short-term debt - net                                                                                    | (284)   | 578     | (797)   |\n| Repayment of debt (maturities greater than 90 days)                                                                | (1,034) | (962)   | (992)   |\n| Proceeds from debt (maturities greater than 90 days)                                                               | 2,251   | 1,987   | 2,832   |\n| Purchases of treasury stock                                                                                        | (4,870) | (2,068) | (3,753) |\n| Proceeds from issuance of treasury stock pursuant to stock option and benefit plans                                | 485     | 734     | 804     |\n| Dividends paid to shareholders                                                                                     | (3,193) | (2,803) | (2,678) |\n| Other - net                                                                                                        | (56)    | (121)   | (42)    |\n| Net cash provided by (used in) financing activities                                                                | (6,701) | (2,655) | (4,626) |\n| Effect of exchange rate changes on cash and cash equivalents                                                       | (160)   | 156     | (33)    |\n| Net increase (decrease) in cash and cash equivalents                                                               | (200)   | 655     | 600     |\n| Cash and cash equivalents at beginning of year                                                                     | 3,053   | 2,398   | 1,798   |\n| Cash and cash equivalents at end of period                                                                         | $ 2,853 | $ 3,053 | $ 2,398 |"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_12",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "3M Company and Subsidiaries Consolidated Statement of Cash Flow s Years ended December 31",
+    "page_no": 60,
+    "bbox": {
+      "page_no": 60,
+      "l": 56.7,
+      "t": 289.25,
+      "r": 370.6,
+      "b": 280.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: 3M Company and Subsidiaries Consolidated Statement of Cash Flow s Years ended December 31] The accompanying Notes to Consolidated Financial Statements are an integral part of this statement."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_13",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 703.25,
+      "r": 541.48,
+      "b": 676.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Consolidation: 3M is a diversified global manufacturer, technology innovator and marketer of a wide variety of products. All subsidiaries are consolidated. All intercompany transactions are eliminated. As used herein, the term \"3M\" or \"Company\" refers to 3M Company and subsidiaries unless the context indicates otherwise."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_14",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 667.25,
+      "r": 541.41,
+      "b": 631.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Foreign currency translation: Local currencies generally are considered the functional currencies outside the United States. Assets and liabilities for operations in local-currency environments are translated at month-end exchange rates of the period reported. Income and expense items are translated at month-end exchange rates of each applicable month. Cumulative translation adjustments are recorded as a component of accumulated other comprehensive income (loss) in shareholders' equity."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_15",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 622.25,
+      "r": 543.13,
+      "b": 496.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] 3M has a subsidiary in Venezuela, the financial statements of which are remeasured as if its functional currency were that of its parent because Venezuela's economic environment is considered highly inflationary. The operating income of this subsidiary is immaterial as a percent of 3M's consolidated operating income for 2018. The Venezuelan government sets official rates of exchange and conditions precedent to purchase foreign currency at these rates with local currency. The government has also operated various expanded secondary currency exchange mechanisms that have been eliminated and replaced from time to time. Such rates and conditions have been and continue to be subject to change. For the periods presented, the financial statements of 3M's Venezuelan subsidiary were remeasured utilizing the rate associated with the secondary auction mechanism, Tipo de Cambio Complementario, which was redesigned by the Venezuelan government in June 2017 (DICOM), or its predecessor. During the same periods, the Venezuelan government's official exchange was Tipo de Cambio Protegido (DIPRO), or its predecessor. During the third quarter of 2018, the Venezuelan government effected a conversion of its currency to the Sovereign Bolivar (VES), essentially equating to its previous Venezuelan Bolivar divided by 100,000. 3M's uses of these rates were based upon evaluation of a number of factors including, but not limited to, the exchange rate the Company's Venezuelan subsidiary may legally use to convert currency, settle transactions or pay dividends; the probability of accessing and obtaining currency by use of a particular rate or mechanism; and the Company's intent and ability to use a particular exchange mechanism. The Company continues to monitor these circumstances. Changes in applicable exchange rates or exchange mechanisms may continue in the future. As of December 31, 2018, the Company had a balance of net monetary liabilities denominated in VES of approximately 30 million VES and the DICOM exchange rate was approximately 556 VES per U.S. dollar."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_16",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 487.25,
+      "r": 536.86,
+      "b": 424.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] A need to deconsolidate the Company's Venezuelan subsidiary's operations may result from a lack of exchangeability of VEF-denominated cash coupled with an acute degradation in the ability to make key operational decisions due to government regulations in Venezuela. 3M monitors factors such as its ability to access various exchange mechanisms; the impact of government regulations on the Company's ability to manage its Venezuelan subsidiary's capital structure, purchasing, product pricing, and labor relations; and the current political and economic situation within Venezuela. Based upon a review of factors as of December 31, 2018, the Company continues to consolidate its Venezuelan subsidiary. As of December 31, 2018, the balance of accumulated other comprehensive loss associated with this subsidiary was approximately $145 million and the amount of intercompany receivables due from this subsidiary and its total equity balance were not significant."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_17",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 415.25,
+      "r": 543.59,
+      "b": 370.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] 3M has subsidiaries in Argentina, the operating income of which is less than one half of one percent of 3M's consolidated operating income for 2018. Based on various indices, Argentina's cumulative three-year inflation rate exceeded 100 percent in the second quarter of 2018, thus being considered highly inflationary. As a result, beginning in the third quarter of 2018, the financial statements of the Argentine subsidiaries were remeasured as if their functional currency were that of their parent. As of December 31, 2018, the Company had a balance of net monetary assets denominated in Argentine pesos (ARS) of approximately 230 million ARS and the exchange rate was approximately 38 ARS per U.S. dollar."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_18",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 361.25,
+      "r": 535.05,
+      "b": 334.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Use of estimates: The preparation of financial statements in conformity with U.S. generally accepted accounting principles requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and the disclosure of contingent assets and liabilities at the date of the financial statements, and the reported amounts of revenues and expenses during the reporting period. Actual results could differ from these estimates."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_19",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 61,
+    "bbox": {
+      "page_no": 61,
+      "l": 56.7,
+      "t": 325.25,
+      "r": 532.78,
+      "b": 316.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Cash and cash equivalents: Cash and cash equivalents consist of cash and temporary investments with maturities of three months or less when acquired."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_20",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 730.25,
+      "r": 542.04,
+      "b": 649.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Marketable securities: Marketable securities include available-for-sale debt securities and are recorded at fair value. Cost of securities sold use the first in, first out (FIFO) method. The classification of marketable securities as current or non-current is based on the availability for use in current operations. 3M reviews impairments associated with its marketable securities in accordance with the measurement guidance provided by ASC 320, Investments-Debt and Equity Securities, when determining the classification of the impairment as \"temporary\" or \"other-than-temporary\". A temporary impairment charge results in an unrealized loss being recorded in accumulated other comprehensive income as a component of shareholders' equity. Such an unrealized loss does not reduce net income for the applicable accounting period because the loss is not viewed as other-than-temporary. The factors evaluated to differentiate between temporary and other-than-temporary include the projected future cash flows, credit ratings actions, and assessment of the credit quality of the underlying collateral, as well as other factors. Amounts are reclassified out of accumulated other comprehensive income and into earnings upon sale or \"other-than-temporary\" impairment."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_21",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 640.25,
+      "r": 535.27,
+      "b": 595.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Investments: As described in the \"New Accounting Pronouncements\" section, 3M adopted ASU No. 2016-01, Recognition and Measurement of Financial Assets and Financial Liabilities, effective January 1, 2018. As a result, all equity securities that do not result in consolidation and are not accounted for under the equity method are measured at fair value with changes therein reflected in net income. 3M utilizes the measurement alternative for equity investments that do not have readily determinable fair values and measures these investments at cost less impairment plus or minus observable price changes in orderly transactions. The balance of these securities is disclosed in Note 7."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_22",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 586.25,
+      "r": 542.49,
+      "b": 541.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Other assets: Other assets include deferred income taxes, product and other insurance receivables, the cash surrender value of life insurance policies, and other long-term assets. Investments in life insurance are reported at the amount that could be realized under contract at the balance sheet date, with any changes in cash surrender value or contract value during the period accounted for as an adjustment of premiums paid. Cash outflows and inflows associated with life insurance activity are included in \"Purchases of marketable securities and investments\" and \"Proceeds from maturities and sale of marketable securities and investments,\" respectively."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_23",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 532.25,
+      "r": 536.95,
+      "b": 514.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Inventories: Inventories are stated at the lower of cost or net realizable value (NRV), which is defined as estimated selling prices in the ordinary course of business, less reasonably predictable costs of completion, disposal and transportation market. Cost is determined on a first-in, first-out basis."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_24",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 505.25,
+      "r": 543.11,
+      "b": 406.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Property, plant and equipment: Property, plant and equipment, including capitalized interest and internal direct engineering costs, are recorded at cost. Depreciation of property, plant and equipment generally is computed using the straight-line method based on the estimated useful lives of the assets. The estimated useful lives of buildings and improvements primarily range from ten to forty years, with the majority in the range of twenty to forty years. The estimated useful lives of machinery and equipment primarily range from three to fifteen years, with the majority in the range of five to ten years. Fully depreciated assets other than capitalized internally developed software are retained in property, plant and equipment and accumulated depreciation accounts until disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts and the net amount, less proceeds from disposal, is charged or credited to operations. Property, plant and equipment amounts are reviewed for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss would be recognized when the carrying amount of an asset exceeds the estimated undiscounted future cash flows expected to result from the use of the asset and its eventual disposition. The amount of the impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_25",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 397.25,
+      "r": 538.38,
+      "b": 352.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Conditional asset retirement obligations: A liability is initially recorded at fair value for an asset retirement obligation associated with the retirement of tangible long-lived assets in the period in which it is incurred if a reasonable estimate of fair value can be made. Conditional asset retirement obligations exist for certain long-term assets of the Company. The obligation is initially measured at fair value using expected present value techniques. Over time the liabilities are accreted for the change in their present value and the initial capitalized costs are depreciated over the remaining useful lives of the related assets. The asset retirement obligation liability was $122 million and $106 million at December 31, 2018 and 2017, respectively."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_26",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 62,
+    "bbox": {
+      "page_no": 62,
+      "l": 56.7,
+      "t": 343.25,
+      "r": 543.39,
+      "b": 307.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Goodwill: Goodwill is the excess of cost of an acquired entity over the amounts assigned to assets acquired and liabilities assumed in a business combination. Goodwill is not amortized. Goodwill is tested for impairment annually in the fourth quarter of each year, and is tested for impairment between annual tests if an event occurs or circumstances change that would indicate the carrying amount may be impaired. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. 3M did not combine any of its reporting units for impairment testing. The impairment loss is measured as the amount by which the carrying value of the reporting unit's net assets exceeds its estimated fair value, not to exceed the carrying value of the reporting unit's goodwill. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups or by using a discounted cash flow analysis. Companies have the option to first assess qualitative factors to determine whether the fair value of a reporting unit is not \"more likely than not\" less than its carrying amount, which is commonly referred to as \"Step 0\". 3M has chosen not to apply Step 0 for its annual goodwill assessments."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_27",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 63,
+    "bbox": {
+      "page_no": 63,
+      "l": 56.7,
+      "t": 667.25,
+      "r": 540.63,
+      "b": 595.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Intangible assets: Intangible asset types include customer related, patents, other technology-based, tradenames and other intangible assets acquired from an independent party. Intangible assets with a definite life are amortized over a period ranging from three to twenty years on a systematic and rational basis (generally straight line) that is representative of the asset's use. The estimated useful lives vary by category, with customer-related largely between ten to seventeen years, patents largely between four to thirteen years, other technology-based largely between five to fifteen years, definite lived tradenames largely between three and twenty years, and other intangibles largely between five to thirteen years. Intangible assets are removed from their respective gross asset and accumulated amortization accounts when they are no longer in use. Refer to Note 4 for additional details on the gross amount and accumulated amortization of the Company's intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as incurred, within \"Research, development and related expenses.\""
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_28",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 63,
+    "bbox": {
+      "page_no": 63,
+      "l": 56.7,
+      "t": 586.25,
+      "r": 542.97,
+      "b": 550.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Intangible assets with a definite life are tested for impairment whenever events or circumstances indicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss is recognized when the carrying amount exceeds the estimated undiscounted cash flows from the asset's or asset group's ongoing use and eventual disposition. If an impairment is identified, the amount of the impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_29",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 63,
+    "bbox": {
+      "page_no": 63,
+      "l": 56.7,
+      "t": 541.25,
+      "r": 540.53,
+      "b": 514.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Intangible assets with an indefinite life, namely certain tradenames, are not amortized. Indefinite-lived intangible assets are tested for impairment annually, and are tested for impairment between annual tests if an event occurs or circumstances change that would indicate that the carrying amount may be impaired. An impairment loss would be recognized when the fair value is less than the carrying value of the indefinite-lived intangible asset."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_30",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 63,
+    "bbox": {
+      "page_no": 63,
+      "l": 56.7,
+      "t": 505.25,
+      "r": 542.15,
+      "b": 424.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Restructuring actions: Restructuring actions generally include significant actions involving employee-related severance charges, contract termination costs, and impairment or accelerated depreciation/amortization of assets associated with such actions. Employee-related severance charges are largely based upon distributed employment policies and substantive severance plans. These charges are reflected in the quarter when the actions are probable and the amounts are estimable, which typically is when management approves the associated actions. Severance amounts for which affected employees were required to render service in order to receive benefits at their termination dates were measured at the date such benefits were communicated to the applicable employees and recognized as expense over the employees' remaining service periods. Contract termination and other charges primarily reflect costs to terminate a contract before the end of its term (measured at fair value at the time the Company provided notice to the counterparty) or costs that will continue to be incurred under the contract for its remaining term without economic benefit to the Company. Asset impairment charges related to intangible assets and property, plant and equipment reflect the excess of the assets' carrying values over their fair values."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_31",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 63,
+    "bbox": {
+      "page_no": 63,
+      "l": 56.7,
+      "t": 415.25,
+      "r": 526.28,
+      "b": 388.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Revenue (sales) recognition: 3M adopted ASU No. 2014-09, Revenue from Contracts with Customers, and other related ASUs (collectively, ASC 606, Revenue from Contracts with Customers) on January 1, 2018 using the modified retrospective transition approach. See additional disclosure relative to adoption of this ASU in Note 2."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_32",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 63,
+    "bbox": {
+      "page_no": 63,
+      "l": 56.7,
+      "t": 379.25,
+      "r": 540.58,
+      "b": 334.01,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] The Company sells a wide range of products to a diversified base of customers around the world and has no material concentration of credit risk or significant payment terms extended to customers. The vast majority of 3M's customer arrangements contain a single performance obligation to transfer manufactured goods as the promise to transfer the individual goods is not separately identifiable from other promises in the contracts and, therefore, not distinct. However, to a limited extent 3M also enters into customer arrangements that involve intellectual property out-licensing, multiple performance obligations (such as equipment, installation and service), software with coterminous post-contract support, services and non-standard terms and conditions."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_33",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 739.25,
+      "r": 538.38,
+      "b": 703.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Revenue is recognized when control of goods has transferred to customers. For the majority of the Company's customer arrangements, control transfers to customers at a point-in-time when goods/services have been delivered as that is generally when legal title, physical possession and risks and rewards of goods/services transfers to the customer. In limited arrangements, control transfers over time as the customer simultaneously receives and consumes the benefits as 3M completes the performance obligation(s)."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_34",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 694.25,
+      "r": 540.78,
+      "b": 595.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Revenue is recognized at the transaction price which the Company expects to be entitled. When determining the transaction price, 3M estimates variable consideration applying the portfolio approach practical expedient under ASC 606. The main sources of variable consideration for 3M are customer rebates, trade promotion funds, and cash discounts. These sales incentives are recorded as a reduction to revenue at the time of the initial sale using the most-likely amount estimation method. The most-likely amount method is based on the single most likely outcome from a range of possible consideration outcomes. The range of possible consideration outcomes are primarily derived from the following inputs: sales terms, historical experience, trend analysis, and projected market conditions in the various markets served. Because 3M serves numerous markets, the sales incentive programs offered vary across businesses, but the most common incentive relates to amounts paid or credited to customers for achieving defined volume levels or growth objectives. There are no material instances where variable consideration is constrained and not recorded at the initial time of sale. Free goods are accounted for as an expense and recorded in cost of sales. Product returns are recorded as a reduction to revenue based on anticipated sales returns that occur in the normal course of business. 3M primarily has assurance-type warranties that do not result in separate performance obligations. Sales, use, value-added, and other excise taxes are not recognized in revenue. The Company has elected to present revenue net of sales taxes and other similar taxes."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_35",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 586.25,
+      "r": 542.91,
+      "b": 559.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] For substantially all arrangements recognized over time, the Company applies the \"right to invoice\" practical expedient. As a result, 3M recognizes revenue at the invoice amount when the entity has a right to invoice a customer at an amount that corresponds directly with the value to the customer of the Company's performance completed to date."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_36",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 550.25,
+      "r": 542.94,
+      "b": 532.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] For contracts with multiple performance obligations, the Company allocates the contract's transaction price to each performance obligation using 3M's best estimate of the standalone selling price of each distinct good or service in the contract."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_37",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 523.25,
+      "r": 521.53,
+      "b": 505.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] The Company did not recognize any material revenue in the current reporting period for performance obligations that were fully satisfied in previous periods."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_38",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 496.25,
+      "r": 534.28,
+      "b": 469.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] The Company does not have material unfulfilled performance obligation balances for contracts with an original length greater than one year in any years presented. Additionally, the Company does not have material costs related to obtaining a contract with amortization periods greater than one year for any year presented."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_39",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 460.25,
+      "r": 338.8,
+      "b": 451.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] 3M applies ASC 606 utilizing the following allowable exemptions or practical expedients:"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_40",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 71.1,
+      "t": 451.25,
+      "r": 488.04,
+      "b": 442.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Exemption to not disclose the unfulfilled performance obligation balance for contracts with an original length of one year or less."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_41",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 71.1,
+      "t": 442.25,
+      "r": 540.16,
+      "b": 424.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Practical expedient relative to costs of obtaining a contract by expensing sales commissions when incurred because the amortization period would have been one year or less."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_42",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 71.1,
+      "t": 424.25,
+      "r": 353.34,
+      "b": 415.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Portfolio approach practical expedient relative to estimation of variable consideration."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_43",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 71.1,
+      "t": 415.25,
+      "r": 517.44,
+      "b": 397.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] \"Right to invoice\" practical expedient based on 3M's right to invoice the customer at an amount that reasonably represents the value to the customer of 3M's performance completed to date."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_44",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 71.1,
+      "t": 397.25,
+      "r": 299.63,
+      "b": 388.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Election to present revenue net of sales taxes and other similar taxes."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_45",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 71.1,
+      "t": 388.25,
+      "r": 535.22,
+      "b": 370.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Sales-based royalty exemption permitting future intellectual property out-licensing royalty payments to be excluded from the otherwise required remaining performance obligations disclosure."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_46",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 361.25,
+      "r": 540.73,
+      "b": 316.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Accounts receivable and allowances: Trade accounts receivable are recorded at the invoiced amount and do not bear interest. The Company maintains allowances for bad debts, cash discounts, product returns and various other items. The allowance for doubtful accounts and product returns is based on the best estimate of the amount of probable credit losses in existing accounts receivable and anticipated sales returns. The Company determines the allowances based on historical write-off experience by industry and regional economic data and historical sales returns. The Company reviews the allowance for doubtful accounts monthly. The Company does not have any significant off-balance-sheet credit exposure related to its customers."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_47",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 64,
+    "bbox": {
+      "page_no": 64,
+      "l": 56.7,
+      "t": 307.25,
+      "r": 534.05,
+      "b": 289.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Advertising and merchandising: These costs are charged to operations in the period incurred, and totaled $396 million in 2018, $411 million in 2017 and $385 million in 2016."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_48",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 56.7,
+      "t": 730.25,
+      "r": 542.4,
+      "b": 667.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Research, development and related expenses: These costs are charged to operations in the period incurred and are shown on a separate line of the Consolidated Statement of Income. Research, development and related expenses totaled $1.821 billion in 2018, $1.870 billion in 2017 and $1.764 billion in 2016. Research and development expenses, covering basic scientific research and the application of scientific advances in the development of new and improved products and their uses, totaled $1.253 billion in 2018, $1.352 billion in 2017 and $1.248 billion in 2016. Related expenses primarily include technical support; internally developed patent costs, which include costs and fees incurred to prepare, file, secure and maintain patents; amortization of externally acquired patents and externally acquired in-process research and development; and gains/losses associated with certain corporate approved investments in R&D-related ventures, such as equity method effects and impairments."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_49",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 56.7,
+      "t": 658.25,
+      "r": 540.08,
+      "b": 613.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Internal-use software: The Company capitalizes direct costs of services used in the development of, and external software acquired for use as, internal-use software. Amounts capitalized are amortized over a period of three to seven years, generally on a straight-line basis, unless another systematic and rational basis is more representative of the software's use. Amounts are reported as a component of either machinery and equipment or capital leases within property, plant and equipment. Fully depreciated internal-use software assets are removed from property, plant and equipment and accumulated depreciation accounts."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_50",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 56.7,
+      "t": 604.25,
+      "r": 543.68,
+      "b": 559.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Environmental: Environmental expenditures relating to existing conditions caused by past operations that do not contribute to current or future revenues are expensed. Reserves for liabilities related to anticipated remediation costs are recorded on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of feasibility studies, the Company's commitment to a plan of action, or approval by regulatory agencies. Environmental expenditures for capital projects that contribute to current or future operations generally are capitalized and depreciated over their estimated useful lives."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_51",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 56.7,
+      "t": 550.25,
+      "r": 542.61,
+      "b": 505.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Income taxes: The provision for income taxes is determined using the asset and liability approach. Under this approach, deferred income taxes represent the expected future tax consequences of temporary differences between the carrying amounts and tax basis of assets and liabilities. The Company records a valuation allowance to reduce its deferred tax assets when uncertainty regarding their realizability exists. As of December 31, 2018 and 2017, the Company had valuation allowances of $67 million and $81 million on its deferred tax assets, respectively. The Company recognizes and measures its uncertain tax positions based on the rules under ASC 740, Income Taxes."
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_52",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "NOTE 1. Significant Accounting Policies",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 56.7,
+      "t": 496.25,
+      "r": 544.28,
+      "b": 451.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: NOTE 1. Significant Accounting Policies] Earnings per share: The difference in the weighted average 3M shares outstanding for calculating basic and diluted earnings per share attributable to 3M common shareholders is the result of the dilution associated with the Company's stock-based compensation plans. Certain options outstanding under these stock-based compensation plans during the years 2018, 2017 and 2016 were not included in the computation of diluted earnings per share attributable to 3M common shareholders because they would have had an anti-dilutive effect (2.9 million average options for 2018, 0.8 million average options for 2017, and 3.6 million average options for 2016). The computations for basic and diluted earnings per share for the years ended December 31 follow:"
+  },
+  {
+    "chunk_id": "3M_2018_10K_tbl_53",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "table",
+    "section_header": "Earnings Per Share Computations",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 55.63,
+      "t": 423.85,
+      "r": 544.34,
+      "b": 318.54,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Table | Section: Earnings Per Share Computations | Page: 65]\n| (Amounts in millions, except per share amounts)                         | 2018    | 2017    | 2016    |\n|-------------------------------------------------------------------------|---------|---------|---------|\n| Numerator:                                                              |         |         |         |\n| Net income attributable to 3M                                           | $ 5,349 | $ 4,858 | $ 5,050 |\n| Denominator:                                                            |         |         |         |\n| Denominator for weighted average 3M common shares outstanding - basic   | 588.5   | 597.5   | 604.7   |\n| Dilution associated with the Company's stock-based compensation plans   | 13.5    | 15.2    | 14.0    |\n| Denominator for weighted average 3M common shares outstanding - diluted | 602.0   | 612.7   | 618.7   |\n| Earnings per share attributable to 3M common shareholders - basic       | $ 9.09  | $ 8.13  | $ 8.35  |\n| Earnings per share attributable to 3M common shareholders - diluted     | $ 8.89  | $ 7.93  | $ 8.16  |"
+  },
+  {
+    "chunk_id": "3M_2018_10K_txt_54",
+    "doc_name": "3M_2018_10K",
+    "chunk_type": "narrative",
+    "section_header": "Earnings Per Share Computations",
+    "page_no": 65,
+    "bbox": {
+      "page_no": 65,
+      "l": 56.7,
+      "t": 310.25,
+      "r": 540.31,
+      "b": 274.61,
+      "coord_origin": "CoordOrigin.BOTTOMLEFT"
+    },
+    "text": "[Section: Earnings Per Share Computations] Stock-based compensation: The Company recognizes compensation expense for its stock-based compensation programs, which include stock options, restricted stock, restricted stock units (RSUs), performance shares, and the General Employees' Stock Purchase Plan (GESPP). Under applicable accounting standards, the fair value of share-based compensation is determined at the grant date and the recognition of the related expense is recorded over the period in which the share-based compensation vests. However, with respect"
+  }
+]
