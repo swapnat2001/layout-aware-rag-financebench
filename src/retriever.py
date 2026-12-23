@@ -4,6 +4,7 @@ import re
 import chromadb
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
 from src.parser import load_cached_chunks
 
@@ -12,15 +13,7 @@ DEFAULT_CHROMA_DIR = os.path.join("data", "chroma_db")
 DEFAULT_COLLECTION = "financebench_docling"
 DEFAULT_EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 
-STOPWORDS = {
-    "a", "an", "the", "is", "are", "was", "were", "be", "been", "being",
-    "in", "on", "at", "to", "for", "of", "with", "by", "from", "as", "into",
-    "what", "which", "who", "whom", "this", "that", "these", "those",
-    "and", "or", "but", "if", "so", "it", "its", "their", "you", "your",
-    "give", "response", "question", "answer", "assume", "following",
-    "relying", "details", "shown", "based", "using", "only", "public",
-    "equities", "analyst", "primarily", "please", "can", "could", "would",
-}
+
 
 SYNONYMS = {
     r"\bppne\b": "property plant and equipment net pp&e",
@@ -40,11 +33,11 @@ def expand_financial_query(text):
 
 
 def tokenize_clean(text):
-    """Lowercase alphanumeric tokenization with conversational stopwords removed."""
+    """Lowercase alphanumeric tokenization with standard English stopwords removed."""
     tokens = re.findall(r"[a-zA-Z0-9]+", text.lower())
     cleaned = []
     for token in tokens:
-        if token not in STOPWORDS and len(token) > 1:
+        if token not in ENGLISH_STOP_WORDS and len(token) > 1:
             cleaned.append(token)
     return cleaned
 

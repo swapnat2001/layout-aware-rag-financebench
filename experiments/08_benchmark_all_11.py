@@ -7,6 +7,7 @@ import chromadb
 import ollama
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
 CACHE_DIR = os.path.join("data", "parsed_cache")
 CHROMA_DIR = os.path.join("data", "chroma_db")
@@ -27,15 +28,7 @@ SLM_MODEL = "qwen2.5:3b"
 RRF_K = 60
 MAX_TABLE_ATTEMPTS = 3
 
-STOPWORDS = {
-    "a", "an", "the", "is", "are", "was", "were", "be", "been", "being",
-    "in", "on", "at", "to", "for", "of", "with", "by", "from", "as", "into",
-    "what", "which", "who", "whom", "this", "that", "these", "those",
-    "and", "or", "but", "if", "so", "it", "its", "their", "you", "your",
-    "give", "response", "question", "answer", "assume", "following",
-    "relying", "details", "shown", "based", "using", "only", "public",
-    "equities", "analyst", "primarily", "please", "can", "could", "would",
-}
+
 
 SYNONYMS = {
     r"\bppne\b": "property plant and equipment net pp&e",
@@ -55,8 +48,7 @@ def expand_financial_query(text):
 
 def tokenize_clean(text):
     tokens = re.findall(r"[a-zA-Z0-9]+", text.lower())
-    return [t for t in tokens if t not in STOPWORDS and len(t) > 1]
-
+    return [t for t in tokens if t not in ENGLISH_STOP_WORDS and len(t) > 1]
 
 def weighted_rrf(ranked_lists, weights, k=60):
     scores = {}

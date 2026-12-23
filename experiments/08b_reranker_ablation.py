@@ -6,6 +6,7 @@ import time
 import chromadb
 from rank_bm25 import BM25Okapi
 from sentence_transformers import CrossEncoder, SentenceTransformer
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
 CACHE_DIR = os.path.join("data", "parsed_cache")
 CHROMA_DIR = os.path.join("data", "chroma_db")
@@ -26,15 +27,6 @@ RERANKER_MODEL_NAME = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 RRF_K = 60
 RERANK_TOP_N = 15
 
-STOPWORDS = {
-    "a", "an", "the", "is", "are", "was", "were", "be", "been", "being",
-    "in", "on", "at", "to", "for", "of", "with", "by", "from", "as", "into",
-    "what", "which", "who", "whom", "this", "that", "these", "those",
-    "and", "or", "but", "if", "so", "it", "its", "their", "you", "your",
-    "give", "response", "question", "answer", "assume", "following",
-    "relying", "details", "shown", "based", "using", "only", "public",
-    "equities", "analyst", "primarily", "please", "can", "could", "would",
-}
 
 SYNONYMS = {
     r"\bppne\b": "property plant and equipment net pp&e",
@@ -56,7 +48,7 @@ def tokenize_clean(text):
     tokens = re.findall(r"[a-zA-Z0-9]+", text.lower())
     cleaned = []
     for t in tokens:
-        if t not in STOPWORDS and len(t) > 1:
+        if t not in ENGLISH_STOP_WORDS and len(t) > 1:
             cleaned.append(t)
     return cleaned
 
